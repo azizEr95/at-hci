@@ -1,0 +1,1270 @@
+Arduino_UNO_R4:
+  Name: Arduino UNO R4
+  Description: Primary 32-bit microcontroller board (Renesas RA4M1, USB-C, 5V logic, onboard DAC)
+  Specs:
+    Kit: Starter Kit
+    German: Arduino UNO R4 (Mikrocontroller-Board)
+    Voltage: 5 V
+    Interface: USB-C
+  Suppliers:
+    Reichelt:
+      PartNo: ARDUINO-UNO-R4-MINIMA
+      Link: https://www.reichelt.de/de/de/shop/produkt/arduino_uno_rev4_minima_ra4m1-353160
+    BerryBase:
+      PartNo: arduino-uno-r4-minima
+      Link: https://www.berrybase.de/arduino-uno-r4-minima
+
+ESP32:
+  Name: ESP32 Development Board (Alternative)
+  Description: Compact dual-core 3.3V microcontroller board (Wi-Fi/BLE, Arduino IDE compatible)
+  Specs:
+    German: ESP32 Entwicklungsboard
+    Voltage: 3.3 V
+    Wireless: Wi-Fi + BLE
+  Suppliers:
+    BerryBase:
+      PartNo: ESP32-S3-PICO
+      Link: https://www.berrybase.de/waveshare-esp32-s3-pico-dev-board-2-4-ghz-dual-core-prozessor-240-mhz-16mb-flash-mit-header
+
+ESP32_Extension_Board:
+  Name: ESP32 Extension Board
+  Description: Breakout extension board for easier jumper-wire access to ESP32 pins
+  Specs:
+    German: ESP32 Erweiterungsboard
+  Suppliers:
+    Amazon:
+      PartNo: B0GJJRXVYW
+      Link: https://www.amazon.de/dp/B0GJJRXVYW?th=1
+
+Micro_Servo_MG90S:
+  Name: MG90S Micro Servo Motor
+  Description: Metal-gear micro servo actuator for force/position haptic feedback
+  Specs:
+    German: Micro-Servomotor (MG90S, Metallgetriebe)
+    Voltage: 4.8–6 V
+  Suppliers:
+    Roboter-Bausatz:
+      PartNo: MG90S
+      Link: https://www.roboter-bausatz.de/p/mg90s-micro-servo-motor
+
+Vibration_Motor_Iduino:
+  Name: Iduino Vibration Motor Module (TC-9520268)
+  Description: Compact Arduino-compatible vibration motor module for cutaneous haptic feedback
+  Specs:
+    Manufacturer: Iduino
+    Manufacturer Part No.: TC-9520268
+    Kit: Starter Kit
+    German: Vibrationsmotor-Modul
+    Voltage: 3.0–5.3 V DC
+    Dimensions: 28.5 × 22 × 5.1 mm
+    Weight: 6 g
+  Suppliers:
+    Conrad:
+      PartNo: "2380067"
+      Link: https://www.conrad.de/de/p/iduino-tc-9520268-n-a-vibrationsmotor-1-st-passend-fuer-entwicklungskits-arduino-2380067.html
+
+N20_Gear_Motor_Encoder:
+  Name: Waveshare N20 DC Gear Motor with Hall Encoder
+  Description: Full-metal gear DC motor (200 RPM, 1:150, 12V) with integrated Hall encoder
+  Specs:
+    German: N20 DC-Getriebemotor mit Hall-Encoder
+    Voltage: 12 V
+    Speed: 200 RPM
+  Suppliers:
+    BerryBase:
+      PartNo: N20-HALL-200RPM
+      Link: https://www.berrybase.de/waveshare-n20-dc-getriebemotor-hall-encoder-vollmetallgetriebe-200-u-min-1-150-6-pin-12v
+
+Mono_Speaker_3W:
+  Name: Mono Enclosed Speaker (3W, 4 Ohm)
+  Description: Compact 3W 4-ohm enclosed speaker for audio or vibro-acoustic feedback
+  Specs:
+    German: Mono-Gehäuselautsprecher (3 W, 4 Ohm)
+    Power: 3 W
+    Impedance: 4 Ohm
+  Suppliers:
+    BerryBase:
+      PartNo: SPEAKER-3W-4OHM
+      Link: https://www.berrybase.de/mono-gehaeuselautsprecher-3w-4-ohm
+
+Rotary_Encoder_KY040:
+  Name: Joy-it COM-KY040RE Rotary Encoder
+  Description: Unlimited-rotation rotary encoder with integrated push button
+  Specs:
+    German: Drehgeber (Rotary Encoder)
+  Suppliers:
+    Conrad:
+      PartNo: "1695709"
+      Link: https://www.conrad.de/de/p/joy-it-com-ky040re-sensorkit-1-st-1695709.html
+
+IMU_BNO055:
+  Name: Adafruit BNO055 9-DOF IMU (STEMMA QT)
+  Description: Absolute orientation 9-DOF accelerometer/gyroscope/magnetometer breakout
+  Specs:
+    German: 9-DOF Orientierungssensor / IMU (Beschleunigungs- & Gyrosensor)
+    Interface: I2C (STEMMA QT / Qwiic)
+  Suppliers:
+    BerryBase:
+      PartNo: ADA-BNO055
+      Link: https://www.berrybase.de/adafruit-stemma-qt-qwiic-9-dof-absolute-orientation-imu-fusion-breakout-bno055
+
+Force_Sensor_FSR402:
+  Name: Seeed Grove Round Pressure Sensor (FSR402)
+  Description: Round force-sensitive resistor for grip/pressure input
+  Specs:
+    German: Runder Drucksensor (Kraftsensor FSR402)
+  Suppliers:
+    BerryBase:
+      PartNo: GROVE-FSR402
+      Link: https://www.berrybase.de/seeed-grove-runder-druck-sensor-fsr402
+
+Slide_Potentiometer_10k:
+  Name: Slide Potentiometer Mono 10 kOhm Linear
+  Description: Linear 10 kOhm mono slide potentiometer for continuous linear input
+  Specs:
+    German: Schiebepotentiometer (10 kOhm, linear)
+    Resistance: 10 kOhm
+  Suppliers:
+    Reichelt:
+      PartNo: "73884"
+      Link: https://www.reichelt.de/de/de/shop/produkt/schiebepotentiometer_mono_10_kohm_linear-73884
+
+Fader_Knob_White:
+  Name: Fader Knob (Ribbed T-Lever, White)
+  Description: Ribbed T-lever slider cap for linear slide potentiometers
+  Specs:
+    German: Faderknopf (gerippt, T-Hebel, weiß)
+  Suppliers:
+    Reichelt:
+      PartNo: "73955"
+      Link: https://www.reichelt.de/de/de/shop/produkt/faderknopf_gerippt_t-lever_weiss-73955
+
+Slide_Potentiometer_Module:
+  Name: Slide Potentiometer Breakout Module (3.3–5V, 2x 5 kOhm)
+  Description: Dual 5 kOhm linear slide potentiometer breakout board for Arduino/ESP32
+  Specs:
+    German: Schiebepotentiometer-Modul (3,3–5 V, 2x 5 kOhm)
+    Voltage: 3.3–5 V
+  Suppliers:
+    Reichelt:
+      PartNo: "282572"
+      Link: https://www.reichelt.de/de/de/shop/produkt/entwicklerboards_-_schiebepotentiometer_3_3_5_v_2x_5k-282572
+
+Panel_Push_Button_16mm:
+  Name: Panel-Mount Push Button 16mm (Domed, Screw Terminals)
+  Description: 16mm panel-mount momentary push button with 2 screw terminals
+  Specs:
+    German: Einbau-Drucktaster (16 mm, Schraubklemme)
+  Suppliers:
+    Reichelt:
+      PartNo: "411465"
+      Link: https://www.reichelt.de/de/de/shop/produkt/drucktaster_zum_einbau_16_mm_2_x_schraubklemme_taster_gewoelbt-411465
+
+Emergency_Stop_Switch:
+  Name: Emergency Stop Switch (TRU Components, 3A, 1 NC, IP40)
+  Description: Latching emergency stop switch (1 normally closed contact, 3A)
+  Specs:
+    German: Not-Aus-Schalter (3 A, 1 Öffner, IP40)
+  Suppliers:
+    Conrad:
+      PartNo: "2304758"
+      Link: https://www.conrad.de/de/p/tru-components-not-aus-schalter-3-a-1-oeffner-ip40-1-st-2304758.html
+
+Tactile_Push_Button_12mm:
+  Name: Tactile Push Button 12x12mm (H=7.3mm) + Cap
+  Description: Through-hole momentary push button (12x12mm) compatible with 13mm round caps (yellow, red, black)
+  Specs:
+    German: Kurzhubtaster (12x12 mm) + Tasterkappe (Ø 13 mm)
+  Suppliers:
+    BerryBase:
+      PartNo: KHT1212PV73
+      Link: https://www.berrybase.de/kurzhubtaster-printmontage-vertikale-montage-12x12mm-h-7-30mm
+
+Button_Cap_Yellow:
+  Name: Button Cap Ø13mm — Yellow
+  Description: Round 13mm push-button cap (yellow) for 12x12mm tactile switches
+  Specs:
+    German: Tasterkappe rund Ø 13 mm (gelb)
+  Suppliers:
+    BerryBase:
+      PartNo: KHT1212-CAP-Y
+      Link: https://www.berrybase.de/tasterkappe-fuer-kht1212pv73-rund-oe13mm/farbe-gelb
+
+Button_Cap_Red:
+  Name: Button Cap Ø13mm — Red
+  Description: Round 13mm push-button cap (red) for 12x12mm tactile switches
+  Specs:
+    German: Tasterkappe rund Ø 13 mm (rot)
+  Suppliers:
+    BerryBase:
+      PartNo: KHT1212-CAP-R
+      Link: https://www.berrybase.de/tasterkappe-fuer-kht1212pv73-rund-oe13mm/farbe-rot
+
+Button_Cap_Black:
+  Name: Button Cap Ø13mm — Black
+  Description: Round 13mm push-button cap (black) for 12x12mm tactile switches
+  Specs:
+    German: Tasterkappe rund Ø 13 mm (schwarz)
+  Suppliers:
+    BerryBase:
+      PartNo: KHT1212-CAP-BK
+      Link: https://www.berrybase.de/tasterkappe-fuer-kht1212pv73-rund-oe13mm/farbe-schwarz
+
+Motor_Driver_TB6612FNG:
+  Name: TB6612FNG Dual Motor Driver
+  Description: Dual H-bridge DC/stepper motor driver breakout
+  Specs:
+    German: Dualer Motortreiber (TB6612FNG)
+  Suppliers:
+    BerryBase:
+      PartNo: POLOLU-TB6612FNG
+      Link: https://www.berrybase.de/pololu-tb6612fng-dualer-motortreiber
+    Roboter-Bausatz:
+      PartNo: TB6612FNG-MOD
+      Link: https://www.roboter-bausatz.de/p/tb6612fng-dual-dc-motor-stepper-treiber-modul-board-controller-fuer-arduino
+
+MOSFET_Driver_Adafruit:
+  Name: Adafruit MOSFET Driver Breakout (AO3406 + 1N4007)
+  Description: High-current low-side MOSFET driver with flyback diode (3–30V)
+  Specs:
+    German: MOSFET-Treiber-Modul (3–30 V mit Schutzdiode)
+  Suppliers:
+    BerryBase:
+      PartNo: ADA-CQA240327P
+      Link: https://www.berrybase.de/adafruit-cqa240327p-mosfet-driver-jst-ph-2mm-ao3406-mosfet-1n4007-diode-3-30v
+
+I2C_Level_Converter:
+  Name: I2C Logic Level Converter (3.3V / 5V, 4-Channel Bidirectional)
+  Description: Bidirectional 4-channel level shifter for safely connecting 3.3V and 5V logic devices
+  Specs:
+    German: I2C-Pegelwandler (3,3 V / 5 V, bidirektional)
+  Suppliers:
+    Roboter-Bausatz:
+      PartNo: I2C-LVL-4CH
+      Link: https://www.roboter-bausatz.de/p/i2c-pegelwandler-level-konverter-3.3v-5v-bidirektional-4-kanal
+
+Transistor_2N2222A:
+  Name: 2N2222A NPN Bipolar Transistor (40V, 600mA, TO-92)
+  Description: General-purpose NPN switching transistor for driving small motors or LEDs
+  Specs:
+    German: NPN-Bipolartransistor (2N2222A, TO-92)
+  Suppliers:
+    BerryBase:
+      PartNo: 2N2222A
+      Link: https://www.berrybase.de/en/2n2222a-bipolar-transistor-npn-40v-600ma-to-92-3-pin
+
+Diode_1N4148:
+  Name: 1N4148 Switching Diode (100V, 300mA, DO-35)
+  Description: Fast-switching silicon diode (e.g., flyback protection for small inductive loads)
+  Specs:
+    German: Schaltdiode (1N4148)
+  Suppliers:
+    BerryBase:
+      PartNo: 1N4148
+      Link: https://www.berrybase.de/en/1n4148-switching-diode-tht-100v-300ma-do35
+
+Resistor_680_Ohm:
+  Name: Metal Film Resistor 680 Ohm (1/4W, 1%)
+  Description: Through-hole 680-ohm metal film resistor (e.g., transistor base or current limiting)
+  Specs:
+    German: Metallschichtwiderstand (680 Ohm, 1/4 W)
+  Suppliers:
+    BerryBase:
+      PartNo: RES-680R
+      Link: https://www.berrybase.de/en/metal-film-resistor-680.0-ohm-1-4w-1-0207-axial-through-hole-mounting
+
+Capacitor_1000uF:
+  Name: Electrolytic Capacitor 1000 uF 16V
+  Description: Radial electrolytic capacitor for smoothing motor/servo power supply rails
+  Specs:
+    German: Elektrolytkondensator (1000 µF, 16 V)
+  Suppliers:
+    BerryBase:
+      PartNo: CAP-1000UF-16V
+      Link: https://www.berrybase.de/elektrolytkondensator-1000-f-16v-1050c-1-radial-tht
+
+Capacitor_470uF:
+  Name: Electrolytic Capacitor 470 uF 25V
+  Description: Radial electrolytic capacitor for decoupling actuator power rails
+  Specs:
+    German: Elektrolytkondensator (470 µF, 25 V)
+  Suppliers:
+    BerryBase:
+      PartNo: CAP-470UF-25V
+      Link: https://www.berrybase.de/en/electrolytic-capacitor-470-f-25v-1050c-1-radial-tht
+
+Breadboard_400:
+  Name: Half-Size Solderless Breadboard (400 tie-points)
+  Description: Solderless prototyping board for testing circuits
+  Specs:
+    German: Steckbrett / Protoboard (400 Kontakte)
+
+Jumper_Wires_Kit:
+  Name: Pin Jumper Wire Set
+  Description: Assorted prototyping hookup wires (F-F, M-M, F-M, 20cm)
+  Specs:
+    Kit: Starter Kit
+    German: Jumper-Kabel-Set (Steckbrücken, 20 cm)
+  Suppliers:
+    BerryBase:
+      PartNo: JUMPER-40PIN-20CM
+      Link: https://www.berrybase.de/40pin-jumper-dupont-kabel-set-je-1x-f-f-m-m-f-m-20cm
+
+USB_C_Data_Cable:
+  Name: USB-C Data Cable
+  Description: Data-capable USB-C cable for programming and Serial communication
+  Specs:
+    Kit: Starter Kit
+    German: USB-C Datenkabel
+  Suppliers:
+    Conrad:
+      PartNo: "3461520"
+      Link: https://www.conrad.de/de/p/logilink-usb-c-kabel-usb-2-0-usb-c-stecker-1-m-rosa-cu0344-3461520.html
+
+External_Power_Supply:
+  Name: External DC Power Supply (5V / 6V / 12V)
+  Description: External regulated DC power supply for powering Arduino and high-current haptic actuators safely (shared GND)
+  Specs:
+    German: Externes Gleichspannungsnetzteil (Labornetzteil / Netzteil)
+
+Controller_Shell_3D:
+  Name: 3D-Printed Haptic Controller Housing (Two Hollow Halves)
+  Description: Customized modular 3D-modelled housing (see cad/ directory)
+  Specs:
+    German: 3D-gedrucktes Gehäuse (zwei hohle Hälften)
+    Material: PLA (0.2 mm layer height)
+
+M3_Screw_10mm:
+  Name: M3 x 10 mm Machine Screw (Standard)
+  Description: Standard fastener for joining the two hollow halves and mounting internal components (M2 or M4 may also be used where needed)
+  Specs:
+    Kit: Starter Kit
+    German: Zylinderschraube M3 × 10 mm, Innensechskant (DIN 912, geschwärzt)
+  Suppliers:
+    Conrad:
+      PartNo: "814130"
+      Link: https://www.conrad.de/de/p/toolcraft-814130-zylinderschrauben-m3-10-mm-innensechskant-din-912-stahl-8-8-geschwaerzt-1-st-814130.html
+
+M3_Threaded_Insert:
+  Name: M3 Heat-Set Brass Threaded Insert (Standard)
+  Description: Standard brass threaded insert pressed into 3D-printed supporting rings for reusable fastening (M2 or M4 inserts may also be used as needed)
+  Specs:
+    Kit: Starter Kit
+    German: M3-Gewindeeinsatz / Einschmelzmutter (Messing, Standard)
+
+M2_Screw_And_Insert:
+  Name: M2 Machine Screw & Heat-Set Threaded Insert (Optional)
+  Description: Smaller fastener pair for compact modules or sensors with M2 mounting holes
+  Specs:
+    German: M2-Schraube & M2-Gewindeeinsatz (optional)
+
+M4_Screw_And_Insert:
+  Name: M4 Machine Screw & Heat-Set Threaded Insert (Optional)
+  Description: Heavy-duty fastener pair for high-load actuators or grounded mounts
+  Specs:
+    German: M4-Schraube & M4-Gewindeeinsatz (optional)
+
+Cardboard_Sheet:
+  Name: Cardboard Sheet (A4)
+  Description: Cardboard prototyping material for Milestone 1 (regular cardboard, cardstock, or optionally corrugated cardboard)
+  Specs:
+    German: Karton / Pappe (DIN A4)
+
+Hot_Glue_Sticks:
+  Name: Hot Glue Sticks
+  Description: Consumable glue sticks for assembling cardboard prototypes in Milestone 1
+  Specs:
+    German: Heißklebesticks
+
+Hot_Glue_Gun:
+  Name: Hot Glue Gun
+  Description: Tool for bonding cardboard pieces quickly during Milestone 1 prototyping
+  Specs:
+    German: Heißklebepistole
+
+Craft_Knife:
+  Name: Craft Knife & Cutting Mat
+  Description: Tool for cutting cardboard prototypes
+  Specs:
+    German: Cuttermesser & Schneidematte
+
+Digital_Caliper:
+  Name: Digital Caliper
+  Description: Precision caliper for measuring physical electronic components before 3D modelling
+  Specs:
+    Kit: Starter Kit
+    German: Digitaler Messschieber
+  Suppliers:
+    Conrad:
+      PartNo: "2731848"
+      Link: https://www.conrad.de/de/p/kwb-090690-digitaler-messschieber-2731848.html
+
+Digital_Multimeter:
+  Name: Digital Multimeter
+  Description: Tool for checking continuity, supply voltage, and wiring
+  Specs:
+    Kit: Starter Kit
+    German: Digitales Multimeter
+  Suppliers:
+    Conrad:
+      PartNo: "2745591"
+      Link: https://www.conrad.de/de/p/brilliant-tools-bt122900-hand-multimeter-digital-loz-2745591.html
+
+Soldering_Iron:
+  Name: Battery-Powered Soldering Iron (4.5V, 7W)
+  Description: Portable soldering iron for permanent wire connections and heat-set inserts
+  Specs:
+    German: Lötkolben (akkubetrieben)
+  Suppliers:
+    Conrad:
+      PartNo: "2226179"
+      Link: https://www.conrad.de/de/p/toolcraft-loetkolben-4-5-v-7-w-bleistiftform-450-550-c-akkubetrieben-2226179.html
+
+Screwdriver_Hex:
+  Name: M3 Hex / Phillips Screwdriver
+  Description: Tool for mechanical assembly
+  Specs:
+    German: Schraubendreher (M3 Inbus / Kreuzschlitz)
+
+Fan_25mm_5V:
+  Name: Mini Fan 25×25×7 mm (5V DC, Dupont)
+  Description: Small 5V DC fan for airflow / thermal-like haptic cues
+  Specs:
+    German: Lüfter 25×25×7 mm, 5V DC
+    Voltage: 5 V DC
+    Dimensions: 25 × 25 × 7 mm
+  Suppliers:
+    BerryBase:
+      PartNo: "luefter-25x25x7mm-5v-dc-mit-dupont-steckverbinder"
+      Link: https://www.berrybase.de/luefter-25x25x7mm-5v-dc-mit-dupont-steckverbinder
+
+Fan_30mm_5V:
+  Name: Mini Fan 30×30×7 mm (5V DC, Dupont)
+  Description: Small 5V DC fan for airflow / thermal-like haptic cues
+  Specs:
+    German: Lüfter 30×30×7 mm, 5V DC
+    Voltage: 5 V DC
+    Dimensions: 30 × 30 × 7 mm
+  Suppliers:
+    BerryBase:
+      PartNo: "luefter-30x30x7mm-5v-dc-mit-dupont-steckverbinder"
+      Link: https://www.berrybase.de/luefter-30x30x7mm-5v-dc-mit-dupont-steckverbinder
+
+Motor_Driver_L298N:
+  Name: L298N Dual H-Bridge Motor Driver Module
+  Description: Dual H-bridge driver for DC motors and small steppers
+  Specs:
+    German: L298N Dual H-Brücke Motortreiber-Modul
+  Suppliers:
+    BerryBase:
+      PartNo: "l298n-dual-h-bridge-motor-treiber-modul"
+      Link: https://www.berrybase.de/l298n-dual-h-bridge-motor-treiber-modul
+
+Stepper_Driver_MegaPi_DRV8825:
+  Name: Makeblock MegaPi Stepper Motor Driver V1 (DRV8825)
+  Description: DRV8825 stepper driver module (2.5 A, up to 45 V)
+  Specs:
+    German: Makeblock MegaPi Schrittmotortreiber V1 (DRV8825)
+  Suppliers:
+    BerryBase:
+      PartNo: "makeblock-megapi-schrittmotortreiber-v1-drv8825-schraubklemme-3.96-4p-2-5a-45v-5v"
+      Link: https://www.berrybase.de/makeblock-megapi-schrittmotortreiber-v1-drv8825-schraubklemme-3.96-4p-2-5a-45v-5v
+
+DC_Barrel_Jack_Terminal:
+  Name: DC Barrel Jack Coupler 5.5×2.1 mm (Screw Terminal)
+  Description: Connects an external DC power supply plug to wires via a 2-pin screw terminal
+  Specs:
+    German: DC-Kupplung für Hohlstecker 5,5×2,1 mm (Schraubklemme)
+  Suppliers:
+    BerryBase:
+      PartNo: "dc-kupplung-fuer-hohlstecker-5-5x2-1mm-schraubmontage-terminal-block-2-pin"
+      Link: https://www.berrybase.de/dc-kupplung-fuer-hohlstecker-5-5x2-1mm-schraubmontage-terminal-block-2-pin
+
+Flat_Receptacle_2_8mm:
+  Name: Flat Receptacle 2.8 mm, Partially Insulated, Red (100 pcs)
+  Description: Crimp terminals (2.8 × 0.5 mm tabs) for detachable wire connections
+  Specs:
+    German: Flachsteckhülse 2,8 mm, teilisoliert, rot (100 St.)
+  Suppliers:
+    Conrad:
+      PartNo: "1570151"
+      Link: https://www.conrad.de/de/p/tru-components-745098-flachsteckhuelse-steckbreite-2-8-mm-steckdicke-0-5-mm-180-teilisoliert-rot-100-st-1570151.html
+
+Heat_Shrink_Assortment:
+  Name: Heat-Shrink Tubing Assortment (2:1, 160 pcs)
+  Description: Insulation for soldered and crimped joints
+  Specs:
+    German: Schrumpfschlauchsortiment (2:1, 160 St.)
+  Suppliers:
+    Conrad:
+      PartNo: "3347209"
+      Link: https://www.conrad.de/de/p/tru-components-tc-13388836-schrumpfschlauchsortiment-gruen-rot-gelb-blue-klar-weiss-schrumpfrate-2-1-160-st-3347209.html
+
+M3_Screw_6mm:
+  Name: M3 × 6 mm Socket Head Cap Screw (DIN 912, blackened)
+  Description: Hex socket cap screw for short M3 connections
+  Specs:
+    German: Zylinderschraube M3 × 6 mm, Innensechskant (DIN 912, geschwärzt)
+  Suppliers:
+    Conrad:
+      PartNo: "827275"
+      Link: https://www.conrad.de/de/p/toolcraft-827275-zylinderschrauben-m3-6-mm-innensechskant-din-912-stahl-8-8-geschwaerzt-1-st-827275.html
+
+M3_Screw_8mm:
+  Name: M3 × 8 mm Socket Head Cap Screw (DIN 912, blackened)
+  Description: Hex socket cap screw for M3 connections
+  Specs:
+    German: Zylinderschraube M3 × 8 mm, Innensechskant (DIN 912, geschwärzt)
+  Suppliers:
+    Conrad:
+      PartNo: "827278"
+      Link: https://www.conrad.de/de/p/toolcraft-827278-zylinderschrauben-m3-8-mm-innensechskant-din-912-stahl-8-8-geschwaerzt-1-st-827278.html
+
+M3_Screw_16mm:
+  Name: M3 × 16 mm Socket Head Cap Screw (DIN 912, blackened)
+  Description: Hex socket cap screw for longer M3 connections (e.g., joining housing halves)
+  Specs:
+    German: Zylinderschraube M3 × 16 mm, Innensechskant (DIN 912, geschwärzt)
+  Suppliers:
+    Conrad:
+      PartNo: "814148"
+      Link: https://www.conrad.de/de/p/toolcraft-814148-zylinderschrauben-m3-16-mm-innensechskant-din-912-stahl-8-8-geschwaerzt-1-st-814148.html
+
+M3_Screw_5mm_Phillips:
+  Name: M3 × 5 mm Cheese Head Screw (Phillips PH1)
+  Description: Short Phillips screw for mounting modules
+  Specs:
+    German: Schraube M3 × 5 mm, Zylinderkopf, Phillips PH1
+  Suppliers:
+    BerryBase:
+      PartNo: "kraftberg-schraube-m3x5-kopf-zylinder-phillips-ph1-stahl-zink"
+      Link: https://www.berrybase.de/kraftberg-schraube-m3x5-kopf-zylinder-phillips-ph1-stahl-zink
+
+M3_Screw_16mm_Countersunk:
+  Name: M3 × 16 mm Countersunk Screw (hex socket, blackened)
+  Description: Flush-mounted M3 screw for countersunk holes in the housing
+  Specs:
+    German: Schraube M3 × 16 mm, Senkkopf, Innensechskant, geschwärzt
+  Suppliers:
+    BerryBase:
+      PartNo: "schraube-m3x16-senkkopf-geschwaerzt-innensechskant-stahl"
+      Link: https://www.berrybase.de/schraube-m3x16-senkkopf-geschwaerzt-innensechskant-stahl
+
+M3_Hex_Nut:
+  Name: M3 Hex Nut (DIN 934, stainless A2, 100 pcs)
+  Description: Hex nuts for M3 screws
+  Specs:
+    German: Sechskantmutter M3 (DIN 934, Edelstahl A2, 100 St.)
+  Suppliers:
+    Conrad:
+      PartNo: "2287032"
+      Link: https://www.conrad.de/de/p/toolcraft-to-6861096-sechskantmuttern-m3-din-934-edelstahl-v2a-a2-100-st-2287032.html
+
+M2_5_Screw_10mm:
+  Name: M2.5 × 10 mm Cheese Head Screw (Phillips PH1)
+  Description: Screw for boards with M2.5 mounting holes (e.g., Raspberry Pi)
+  Specs:
+    German: Schraube M2,5 × 10 mm, Zylinderkopf, Phillips PH1
+  Suppliers:
+    BerryBase:
+      PartNo: "schraube-m2.5x10-zylinderkopf-phillips-ph1-stahl"
+      Link: https://www.berrybase.de/schraube-m2.5x10-zylinderkopf-phillips-ph1-stahl
+
+M2_5_Screw_3mm_Countersunk:
+  Name: M2.5 × 3 mm Countersunk Screw (Phillips PH1, blackened)
+  Description: Short flush-mounted M2.5 screw
+  Specs:
+    German: Schraube M2,5 × 3 mm, Senkkopf, Phillips PH1, geschwärzt
+  Suppliers:
+    BerryBase:
+      PartNo: "schraube-m2.5x3-senkkopf-geschwaertzt-phillips-ph1-stahl"
+      Link: https://www.berrybase.de/schraube-m2.5x3-senkkopf-geschwaertzt-phillips-ph1-stahl
+
+M2_5_Hex_Nut:
+  Name: M2.5 Hex Nut (H 2 mm, 5 mm)
+  Description: Hex nuts for M2.5 screws
+  Specs:
+    German: Sechskantmutter M2,5 (H 2 mm, SW 5 mm)
+  Suppliers:
+    BerryBase:
+      PartNo: "mutter-sechskant-m2-5-h2mm-5mm"
+      Link: https://www.berrybase.de/mutter-sechskant-m2-5-h2mm-5mm
+
+Shaft_Coupling_6mm:
+  Name: Shaft Coupling 6 mm (Aluminium)
+  Description: Rigid/flexible coupling to connect a 6 mm motor shaft to a mechanism
+  Specs:
+    German: Wellenkupplung 6 mm (Aluminium)
+  Suppliers:
+    Amazon:
+      PartNo: "B0BMSP85GK"
+      Link: https://www.amazon.de/dp/B0BMSP85GK
+
+Soldering_Iron_PCE_ESI100:
+  Name: PCE ESI-100 Cordless Soldering Iron (0–480 °C, 8 W)
+  Description: Battery soldering iron with stand and sponge
+  Specs:
+    German: Akku-Lötkolben PCE-ESI 100
+  Suppliers:
+    Conrad:
+      PartNo: "3594423"
+      Link: https://www.conrad.de/de/p/pce-instruments-akku-loetkolben-pce-esi-100-0-480-c-inkl-halterung-und-schwamm-leistung-8-w-aufheizzeit-ca-20-s-3594423.html
+
+Tachometer_PCE_DT50:
+  Name: PCE-DT 50 Tachometer
+  Description: Measures motor rotation speed (RPM) for tuning motor-based haptic cues
+  Specs:
+    German: Drehzahlmessgerät PCE-DT 50
+  Suppliers:
+    Conrad:
+      PartNo: "2452412"
+      Link: https://www.conrad.de/de/p/pce-instruments-drehzahlmessgeraet-pce-dt-50-2452412.html
+
+Durometer_PCE_PFG100:
+  Name: PCE-PFG 100 Durometer
+  Description: Measures material hardness, e.g., to compare the firmness of 3D-printed or soft materials for haptic surfaces
+  Specs:
+    German: Durometer PCE-PFG 100
+  Suppliers:
+    Conrad:
+      PartNo: "2620716"
+      Link: https://www.conrad.de/de/p/pce-instruments-durometer-pce-pfg-100-2620716.html
+
+Crimping_Pliers_Knipex:
+  Name: KNIPEX 97 21 215 C Crimping Pliers
+  Description: Crimping pliers for insulated terminals
+  Specs:
+    German: Crimpzange KNIPEX 97 21 215 C
+  Suppliers:
+    Conrad:
+      PartNo: "2886719"
+      Link: https://www.conrad.de/de/p/knipex-97-21-215-c-crimpzange-mit-mehrkomponenten-huellen-2886719.html
+
+Screwdriver_Phillips_PH0:
+  Name: Phillips Screwdriver PH0 (50 mm blade)
+  Description: Small Phillips screwdriver for PH0/PH1 screws on modules
+  Specs:
+    German: Kreuzschlitz-Schraubendreher PH0 (Toolcraft)
+  Suppliers:
+    Conrad:
+      PartNo: "1761451"
+      Link: https://www.conrad.de/de/p/toolcraft-to-5284353-werkstatt-kreuzschlitz-schraubendreher-0-klingenlaenge-50-mm-1761451.html
+
+Arduino_UNO_R4_WiFi:
+  Name: Arduino UNO R4 WiFi (RA4M1 + ESP32-S3)
+  Description: UNO R4 with onboard ESP32-S3 for WiFi / Bluetooth
+  Specs:
+    German: Arduino UNO Rev4 WiFi
+  Suppliers:
+    Reichelt:
+      PartNo: "353108"
+      Link: https://www.reichelt.de/de/de/shop/produkt/arduino_uno_rev4_wifi_ra4m1_esp32-s3-353108
+
+Electronic_Fun_Kit:
+  Name: Electronic Fun Kit (breadboard, LEDs, resistors, potentiometers)
+  Description: Assorted starter electronics for breadboard prototyping
+  Specs:
+    German: Elektronik-Experimentierset
+  Suppliers:
+    Amazon:
+      PartNo: "B01J79YG8G"
+      Link: https://www.amazon.de/dp/B01J79YG8G
+
+Vibration_Motor_11x6mm:
+  Name: Vibration Motor 11 × 6 × 4.6 mm
+  Description: Small ERM vibration motor
+  Specs:
+    German: Vibrationsmotor 11 × 6 × 4,6 mm
+  Suppliers:
+    BerryBase:
+      PartNo: "vibrationsmotor-11-6-4-6-4-8mm"
+      Link: https://www.berrybase.de/vibrationsmotor-11-6-4-6-4-8mm
+
+Vibration_Motor_Mini_C:
+  Name: Mini Vibration Motor (unbalanced mass, type C)
+  Description: Miniature ERM vibration motor
+  Specs:
+    German: Mini-Vibrationsmotor (Unwuchtmotor), Typ C
+  Suppliers:
+    Conrad:
+      PartNo: "927489579"
+      Link: https://www.conrad.de/de/p/mini-vibrationsmotor-unwucht-motor-miniatur-ruettelmotor-kleiner-elektromotor-c-927489579.html
+
+Vibration_Motor_Mini_D:
+  Name: Mini Vibration Motor (unbalanced mass, type D)
+  Description: Miniature ERM vibration motor
+  Specs:
+    German: Mini-Vibrationsmotor (Unwuchtmotor), Typ D
+  Suppliers:
+    Conrad:
+      PartNo: "927489606"
+      Link: https://www.conrad.de/de/p/mini-vibrationsmotor-unwucht-motor-miniatur-ruettelmotor-kleiner-elektromotor-d-927489606.html
+
+Vibration_Motor_Mini_F:
+  Name: Mini Vibration Motor (unbalanced mass, type F)
+  Description: Miniature ERM vibration motor
+  Specs:
+    German: Mini-Vibrationsmotor (Unwuchtmotor), Typ F
+  Suppliers:
+    Conrad:
+      PartNo: "927489600"
+      Link: https://www.conrad.de/de/p/mini-vibrationsmotor-unwucht-motor-miniatur-ruettelmotor-kleiner-elektromotor-f-927489600.html
+
+Vibration_Motor_12V_28mm:
+  Name: Vibration Motor 12 V, Ø 28 mm (unbalanced mass)
+  Description: Strong ERM vibration motor for grounded or larger devices
+  Specs:
+    German: Vibrationsmotor 12 V, Ø 28 mm (Unwuchtmotor)
+  Suppliers:
+    Conrad:
+      PartNo: "927664621"
+      Link: https://www.conrad.de/de/p/vibrationsmotor-12v-o28mm-unwuchtmotor-ruettelmotor-unwucht-elektromotor-a-927664621.html
+
+Vibration_Motor_3V_150mA:
+  Name: Vibration Motor 3 V, 150 mA, 10,000 rpm
+  Description: ERM vibration motor
+  Specs:
+    German: Vibrationsmotor 3 V, 150 mA, 10.000 U/min
+  Suppliers:
+    Reichelt:
+      PartNo: "152129"
+      Link: https://www.reichelt.de/de/de/shop/produkt/vibrationsmotor_3_v_150_ma_10_000_u_min-152129
+
+Vibration_Motor_2V4_100mA:
+  Name: DC Vibration Motor 2.4 V, 100 mA, 13,000 rpm
+  Description: ERM vibration motor
+  Specs:
+    German: DC-Vibrationsmotor 2,4 V, 100 mA, 13.000 U/min
+  Suppliers:
+    Reichelt:
+      PartNo: "330661"
+      Link: https://www.reichelt.de/de/de/shop/produkt/dc-vibrationsmotor_2_4v_100ma_13000rpm-330661
+
+Vibration_Motor_2V7_65mA_SMD:
+  Name: DC Vibration Motor 2.7 V, 65 mA, 14,000 rpm (SMD)
+  Description: Small SMD ERM vibration motor
+  Specs:
+    German: DC-Vibrationsmotor 2,7 V, 65 mA, 14.000 U/min (SMD)
+  Suppliers:
+    Reichelt:
+      PartNo: "330666"
+      Link: https://www.reichelt.de/de/de/shop/produkt/dc-vibrationsmotor_2_7v_65ma_14000rpm_smd-330666
+
+Fan_30mm_10mm_Reichelt:
+  Name: Fan 30 × 30 × 10 mm (developer boards)
+  Description: Small fan for airflow / thermal-like haptic cues
+  Specs:
+    German: Entwicklerboards – Lüfter 30 × 30 × 10 mm
+  Suppliers:
+    Reichelt:
+      PartNo: "253650"
+      Link: https://www.reichelt.de/de/de/shop/produkt/entwicklerboards_-_luefter_30_x_30_x_10_mm-253650
+
+Fan_40mm_PWM:
+  Name: Fan 40 × 40 × 20 mm (PWM controllable)
+  Description: PWM-controllable fan for airflow haptic cues
+  Specs:
+    German: Lüfter 40 × 40 × 20 mm, PWM-regelbar
+  Suppliers:
+    BerryBase:
+      PartNo: "luefter-40x40x20mm-pwm-regelbar-fuer-nvidia-jetson-nano"
+      Link: https://www.berrybase.de/luefter-40x40x20mm-pwm-regelbar-fuer-nvidia-jetson-nano
+
+Servo_20kg:
+  Name: PWM Servo Motor up to 20 kg·cm
+  Description: High-torque servo for kinesthetic feedback (resistance, motion)
+  Specs:
+    German: PWM-Servomotor bis 20 kg/cm
+  Suppliers:
+    Reichelt:
+      PartNo: "219023"
+      Link: https://www.reichelt.de/de/de/shop/produkt/pwm_servomotor_bis_20_kg_cm_-_ersatzservo_fuer_grab-it_roboterarm-219023
+
+Stepper_NEMA17:
+  Name: Stepper Motor NEMA 17 (1.8°, 1.5 A, 3.3 V)
+  Description: Stepper motor for precise kinesthetic mechanisms
+  Specs:
+    German: Schrittmotor NEMA 17, 1,8°, 1,5 A
+  Suppliers:
+    Reichelt:
+      PartNo: "269223"
+      Link: https://www.reichelt.de/de/de/shop/produkt/schrittmotor_nema_17_1_8_1_5_a_3_3_v-269223
+
+Gear_Motor_12V_Modelcraft:
+  Name: Modelcraft Gear Motor 12 V, 5:1
+  Description: DC gear motor
+  Specs:
+    German: Getriebemotor 12 V, 5:1 (Modelcraft)
+  Suppliers:
+    Conrad:
+      PartNo: "234253"
+      Link: https://www.conrad.de/de/p/modelcraft-ig320005-3ac21r-getriebemotor-12-v-5-1-234253.html
+
+DC_Motor_370_6V:
+  Name: DC Motor 41.3 mm, 6 V DC (RF-370)
+  Description: Small DC motor
+  Specs:
+    German: DC-Motor 41,3 mm, 6 V DC
+  Suppliers:
+    Reichelt:
+      PartNo: "163523"
+      Link: https://www.reichelt.de/de/de/shop/produkt/dc-motor_41_3_mm_6_v_dc-163523
+
+DC_Motor_385:
+  Name: 385 DC Motor (6–24 V)
+  Description: DC motor
+  Specs:
+    German: DC-Motor 385 (6–24 V)
+  Suppliers:
+    Amazon:
+      PartNo: "B01LXCSBPQ"
+      Link: https://www.amazon.de/dp/B01LXCSBPQ
+
+Arcade_Joystick_8way:
+  Name: Arcade Joystick 8-Way (78.2 mm, red)
+  Description: Arcade stick input
+  Specs:
+    German: Arcade-Joystick 8-Wege (rot)
+  Suppliers:
+    BerryBase:
+      PartNo: "arcade-joystick-8-wege-78-2mm-hoehe-rot"
+      Link: https://www.berrybase.de/arcade-joystick-8-wege-78-2mm-hoehe-rot
+
+Joystick_Module:
+  Name: Joystick Module (2-axis + push)
+  Description: Analog thumb joystick breakout
+  Specs:
+    German: Entwicklerboards – Joystick-Modul
+  Suppliers:
+    Reichelt:
+      PartNo: "239254"
+      Link: https://www.reichelt.de/de/de/shop/produkt/entwicklerboards_-_joystick_modul-239254
+
+Arcade_Button_Red:
+  Name: Arcade Button with Microswitch — Red
+  Description: Large arcade push button
+  Specs:
+    German: Arcade-Button mit Mikrotaster, rot
+  Suppliers:
+    Reichelt:
+      PartNo: "225319"
+      Link: https://www.reichelt.de/de/de/shop/produkt/arcade_button_mit_mikrostaster_rot-225319
+
+Arcade_Button_Blue:
+  Name: Arcade Button with Microswitch — Blue
+  Description: Large arcade push button
+  Specs:
+    German: Arcade-Button mit Mikrotaster, blau
+  Suppliers:
+    Reichelt:
+      PartNo: "225316"
+      Link: https://www.reichelt.de/de/de/shop/produkt/arcade_button_mit_mikrostaster_blau-225316
+
+Arcade_Button_Yellow:
+  Name: Arcade Button with Microswitch — Yellow
+  Description: Large arcade push button
+  Specs:
+    German: Arcade-Button mit Mikrotaster, gelb
+  Suppliers:
+    Reichelt:
+      PartNo: "225321"
+      Link: https://www.reichelt.de/de/de/shop/produkt/arcade_button_mit_mikrostaster_gelb-225321
+
+Arcade_Button_White:
+  Name: Arcade Button with Microswitch — White
+  Description: Large arcade push button
+  Specs:
+    German: Arcade-Button mit Mikrotaster, weiß
+  Suppliers:
+    Reichelt:
+      PartNo: "225320"
+      Link: https://www.reichelt.de/de/de/shop/produkt/arcade_button_mit_mikrostaster_weiss-225320
+
+Arcade_Button_Black:
+  Name: Arcade Button with Microswitch — Black
+  Description: Large arcade push button
+  Specs:
+    German: Arcade-Button mit Mikroschalter, schwarz
+  Suppliers:
+    Reichelt:
+      PartNo: "225315"
+      Link: https://www.reichelt.de/de/de/shop/produkt/arcade_button_mit_mikroschalter_tastend_schwarz-225315
+
+Arcade_Button_Green:
+  Name: Arcade Button with Microswitch — Green
+  Description: Large arcade push button
+  Specs:
+    German: Arcade-Button mit Mikrotaster, grün
+  Suppliers:
+    Reichelt:
+      PartNo: "225317"
+      Link: https://www.reichelt.de/de/de/shop/produkt/arcade_button_mit_mikrostaster_gruen-225317
+
+Push_Switch_1A_Red:
+  Name: Push Switch 1A-250V, 1× On (red)
+  Description: Latching panel push switch
+  Specs:
+    German: Druckschalter 1A-250V, 1× Ein, rot
+  Suppliers:
+    Reichelt:
+      PartNo: "15414"
+      Link: https://www.reichelt.de/de/de/shop/produkt/druckschalter_1a-250v_1x_ein_rt-15414
+
+Push_Button_0_1A_Red:
+  Name: Push Button 0.1A-24VAC, 1× On (red)
+  Description: Momentary panel push button
+  Specs:
+    German: Drucktaster 0,1A-24VAC, 1× Ein, rot
+  Suppliers:
+    Reichelt:
+      PartNo: "110863"
+      Link: https://www.reichelt.de/de/de/shop/produkt/drucktaster_0_1a-24vac_1x_ein_11_9_1mm_rt-110863
+
+Push_Switch_0_2A_Red:
+  Name: Push Switch 0.2A-60VDC, 1× On (red)
+  Description: Panel push switch
+  Specs:
+    German: Druckschalter 0,2A-60VDC, 1× Ein, rot
+  Suppliers:
+    Reichelt:
+      PartNo: "44441"
+      Link: https://www.reichelt.de/de/de/shop/produkt/druckschalter_0_2a-60vdc_1x_ein_unbeleuchtet_rt-44441
+
+Multimec_Button:
+  Name: Multimec Push Button (no LED, PCB mount)
+  Description: Tactile PCB push button for 3F caps
+  Specs:
+    German: Multimec Taster ohne Beleuchtung, Printanschluss
+  Suppliers:
+    Reichelt:
+      PartNo: "156904"
+      Link: https://www.reichelt.de/de/de/shop/produkt/multimec_taster_ohne_beleucht_printanschluss-156904
+
+Multimec_Cap_Red:
+  Name: Cap for Multimec 3F Button — Round, Red
+  Description: Button cap
+  Specs:
+    German: Kappe für Taster 3F, rund, rot
+  Suppliers:
+    Reichelt:
+      PartNo: "79710"
+      Link: https://www.reichelt.de/de/de/shop/produkt/kappe_fuer_taster_3f_rund_rt-79710
+
+Multimec_Cap_Yellow:
+  Name: Cap for Multimec 3F Button — Round, Yellow
+  Description: Button cap
+  Specs:
+    German: Kappe für Taster 3F, rund, gelb
+  Suppliers:
+    Reichelt:
+      PartNo: "79708"
+      Link: https://www.reichelt.de/de/de/shop/produkt/kappe_fuer_taster_3f_rund_ge-79708
+
+Multimec_Cap_Green:
+  Name: Cap for Multimec 3F Button — Round, Green
+  Description: Button cap
+  Specs:
+    German: Kappe für Taster 3F, rund, grün
+  Suppliers:
+    Reichelt:
+      PartNo: "79706"
+      Link: https://www.reichelt.de/de/de/shop/produkt/kappe_fuer_taster_3f_rund_gn-79706
+
+Multimec_Cap_Blue:
+  Name: Cap for Multimec 3F Button — Round, Blue
+  Description: Button cap
+  Specs:
+    German: Kappe für Taster 3F, rund, blau
+  Suppliers:
+    Reichelt:
+      PartNo: "79705"
+      Link: https://www.reichelt.de/de/de/shop/produkt/kappe_fuer_taster_3f_rund_bl-79705
+
+Multimec_Cap_Black:
+  Name: Cap for Multimec 3F Button — Round, Black
+  Description: Button cap
+  Specs:
+    German: Kappe für Taster 3F, rund, schwarz
+  Suppliers:
+    Reichelt:
+      PartNo: "79711"
+      Link: https://www.reichelt.de/de/de/shop/produkt/kappe_fuer_taster_3f_rund_sw-79711
+
+Coded_Rotary_Switch:
+  Name: Coded Rotary Switch Module
+  Description: Rotary selector with coded (BCD) output
+  Specs:
+    German: Entwicklerboards – Kodierter Drehschalter
+  Suppliers:
+    Reichelt:
+      PartNo: "239260"
+      Link: https://www.reichelt.de/de/de/shop/produkt/entwicklerboards_-_kodierter_drehschalter-239260
+
+Magnetic_Encoder_AS5048A:
+  Name: AS5048A Magnetic Rotary Encoder (PWM / SPI)
+  Description: 14-bit absolute magnetic angle sensor
+  Specs:
+    German: Magnetischer Drehgeber AS5048A (PWM / SPI)
+  Suppliers:
+    Amazon:
+      PartNo: "B08NV8NLQ2"
+      Link: https://www.amazon.de/dp/B08NV8NLQ2
+
+IMU_LSM9DS1:
+  Name: Adafruit 9-DOF LSM9DS1 IMU (STEMMA QT)
+  Description: 9-DOF accelerometer, gyroscope, magnetometer breakout
+  Specs:
+    German: Adafruit 9-DOF LSM9DS1 Breakout (STEMMA QT / Qwiic)
+  Suppliers:
+    Conrad:
+      PartNo: "811682771"
+      Link: https://www.conrad.de/de/p/adafruit-9-dof-lsm9ds1-breakout-board-stemma-qt-qwiic-4634-811682771.html
+
+Arduino_Motor_Shield_L298:
+  Name: Arduino Motor Shield (L298)
+  Description: Dual DC motor driver shield for Arduino UNO
+  Specs:
+    German: Arduino Shield – Motorsteuerung L298
+  Suppliers:
+    Reichelt:
+      PartNo: "130164"
+      Link: https://www.reichelt.de/de/de/shop/produkt/arduino_shield_-_motorsteuerung_l298-130164
+
+Stepper_Driver_A4988:
+  Name: Stepper Motor Driver ST-A4988
+  Description: A4988 stepper driver module
+  Specs:
+    German: Schrittmotor-Treiber ST-A4988
+  Suppliers:
+    Conrad:
+      PartNo: "867508876"
+      Link: https://www.conrad.de/de/p/daycom-schrittmotor-treiber-st-a4988-867508876.html
+
+Stepper_Driver_DRV8825_StepStick:
+  Name: DRV8825 StepStick Stepper Motor Driver
+  Description: DRV8825 stepper driver module
+  Specs:
+    German: DRV8825 StepStick Schrittmotortreiber
+  Suppliers:
+    Conrad:
+      PartNo: "929636061"
+      Link: https://www.conrad.de/de/p/drv8825-stepstick-stepper-motor-driver-treiber-3d-drucker-ramps-reprap-929636061.html
+
+Lab_Power_Supply_32V_15A:
+  Name: Lab Power Supply 1–32 V, 0–15 A (programmable)
+  Description: Stabilized programmable bench power supply
+  Specs:
+    German: Labornetzgerät 1–32 V, 0–15 A, stabilisiert, programmierbar
+  Suppliers:
+    Reichelt:
+      PartNo: "132413"
+      Link: https://www.reichelt.de/de/de/shop/produkt/labornetzgeraet_1_-_32_v_0_-_15_a_stabilisiert_programmierbar-132413
+
+Power_Supply_12V_6A:
+  Name: 12 V / 6 A DC Power Supply (Peltier module)
+  Description: "Power supply for the Peltier module (thermal haptic cues: heat / cold)"
+  Specs:
+    German: Netzteil 12 V / 6 A (Peltier-Modul)
+
+DC_Jack_Adapter_Delock:
+  Name: Delock 65421 DC Jack 5.5 mm to 2-Wire Adapter
+  Description: Connects a DC barrel plug to bare wires
+  Specs:
+    German: DC-Strom-Adapter, DC-Buchse 5,5 mm auf 2-Draht (Delock 65421)
+  Suppliers:
+    Conrad:
+      PartNo: "1880936"
+      Link: https://www.conrad.de/de/p/delock-65421-dc-strom-adapter-1x-dc-buchse-5-5-mm-1x-2-draht-leitung-schwarz-0-00-m-1880936.html
+
+Resistor_220_Ohm:
+  Name: Metal Film Resistor 220 Ohm (0207, 0.6 W)
+  Description: Current-limiting resistor (e.g., LEDs)
+  Specs:
+    German: Widerstand, Metallschicht, 220 Ohm
+  Suppliers:
+    Reichelt:
+      PartNo: "12875"
+      Link: https://www.reichelt.de/de/de/shop/produkt/widerstand_metallschicht_220_ohm_0207_0_6_0_1_-12875
+
+Breadboard_830:
+  Name: Solderless Breadboard (830 tie-points)
+  Description: Full-size breadboard for prototyping
+  Specs:
+    German: Steckboard / Breadboard 830 Kontakte
+  Suppliers:
+    Reichelt:
+      PartNo: "282600"
+      Link: https://www.reichelt.de/de/de/shop/produkt/experimentier-steckboard_830_kontakte-282600
+    BerryBase:
+      PartNo: "breadboard-mit-830-kontakten"
+      Link: https://www.berrybase.de/breadboard-mit-830-kontakten
+
+Jumper_Wires_MM_30cm:
+  Name: Renkforce Jumper Wires M-M, 30 cm (40 pcs)
+  Description: Male-to-male jumper wire set
+  Specs:
+    German: Jumper-Kabel Stecker–Stecker, 30 cm (40 St.)
+  Suppliers:
+    Conrad:
+      PartNo: "2299846"
+      Link: https://www.conrad.de/de/p/renkforce-jkmm403-jumper-kabel-arduino-banana-pi-raspberry-pi-40x-drahtbruecken-stecker-40x-drahtbruecken-stecker-3-2299846.html
+
+Jumper_Wires_MF_30cm:
+  Name: Renkforce Jumper Wires M-F, 30 cm (40 pcs)
+  Description: Male-to-female jumper wire set
+  Specs:
+    German: Jumper-Kabel Stecker–Buchse, 30 cm (40 St.)
+  Suppliers:
+    Conrad:
+      PartNo: "2299844"
+      Link: https://www.conrad.de/de/p/renkforce-jkmf403-jumper-kabel-arduino-banana-pi-raspberry-pi-40x-drahtbruecken-stecker-40x-drahtbruecken-buchse-30-2299844.html
+
+Jumper_Wires_FF_30cm:
+  Name: Renkforce Jumper Wires F-F, 30 cm (40 pcs)
+  Description: Female-to-female jumper wire set
+  Specs:
+    German: Jumper-Kabel Buchse–Buchse, 30 cm (40 St.)
+  Suppliers:
+    Conrad:
+      PartNo: "2299845"
+      Link: https://www.conrad.de/de/p/renkforce-jkff403-jumper-kabel-arduino-banana-pi-raspberry-pi-40x-drahtbruecken-buchse-40x-drahtbruecken-buchse-30-2299845.html
+
+Jumper_Wires_MM_60cm:
+  Name: Renkforce Jumper Wires M-M, 60 cm (40 pcs)
+  Description: Male-to-male jumper wire set
+  Specs:
+    German: Jumper-Kabel Stecker–Stecker, 60 cm (40 St.)
+  Suppliers:
+    Conrad:
+      PartNo: "2299843"
+      Link: https://www.conrad.de/de/p/renkforce-jkmm406-jumper-kabel-arduino-banana-pi-raspberry-pi-40x-drahtbruecken-stecker-40x-drahtbruecken-stecker-6-2299843.html
+
+Jumper_Wires_MF_60cm:
+  Name: Renkforce Jumper Wires M-F, 60 cm (40 pcs)
+  Description: Male-to-female jumper wire set
+  Specs:
+    German: Jumper-Kabel Stecker–Buchse, 60 cm (40 St.)
+  Suppliers:
+    Conrad:
+      PartNo: "2299841"
+      Link: https://www.conrad.de/de/p/renkforce-jkmf406-jumper-kabel-arduino-banana-pi-raspberry-pi-40x-drahtbruecken-stecker-40x-drahtbruecken-buchse-60-2299841.html
+
+Jumper_Wires_FF_60cm:
+  Name: Renkforce Jumper Wires F-F, 60 cm (40 pcs)
+  Description: Female-to-female jumper wire set
+  Specs:
+    German: Jumper-Kabel Buchse–Buchse, 60 cm (40 St.)
+  Suppliers:
+    Conrad:
+      PartNo: "2299842"
+      Link: https://www.conrad.de/de/p/renkforce-jkff406-jumper-kabel-arduino-banana-pi-raspberry-pi-40x-drahtbruecken-buchse-40x-drahtbruecken-buchse-60-2299842.html
+
+Cable_JST_GH_6pin:
+  Name: Breadboard to JST GH Cable, 6-Pin (1.25 mm pitch)
+  Description: Connects JST GH sensors to a breadboard
+  Specs:
+    German: Breadboard-zu-JST-GHR-06V-Kabel, 6-polig
+  Suppliers:
+    BerryBase:
+      PartNo: "breadboard-zu-jst-ghr-06v-kabel-6-pin-1.25mm-raster"
+      Link: https://www.berrybase.de/breadboard-zu-jst-ghr-06v-kabel-6-pin-1.25mm-raster
+
+Cable_JR_Twisted_10m:
+  Name: JR Servo Cable 3 × 0.25 mm², 10 m (twisted)
+  Description: 3-wire cable for extending servo / sensor connections
+  Specs:
+    German: JR-Kabel 3 × 0,25 mm², 10 m, gedrillt
+  Suppliers:
+    Reichelt:
+      PartNo: "149536"
+      Link: https://www.reichelt.de/de/de/shop/produkt/jr_kabel_3_x_0_25_mm_10_m_gedrillt-149536
+
+Cable_JR_Flat_10m:
+  Name: JR Servo Cable 3 × 0.25 mm², 10 m (flat)
+  Description: 3-wire flat cable for servo / sensor connections
+  Specs:
+    German: JR-Kabel 3 × 0,25 mm², 10 m, flach
+  Suppliers:
+    Reichelt:
+      PartNo: "149538"
+      Link: https://secure.reichelt.com/de/en/cable_jr_3x0_25mm_10m_flat-p149538.html
+
+USB_C_Cable_Mcdodo:
+  Name: Mcdodo CA-4770 USB-C to USB-C Cable (65 W, 1.2 m)
+  Description: USB-C cable for programming and Serial communication
+  Specs:
+    German: USB-C-Kabel Mcdodo CA-4770 (65 W, 1,2 m)
+  Suppliers:
+    BerryBase:
+      PartNo: "mcdodo-ca-4770-liquid-silicon-cable-usb-c-usb-c-kabel-mit-led-65w-1-2m-beige"
+      Link: https://www.berrybase.de/mcdodo-ca-4770-liquid-silicon-cable-usb-c-usb-c-kabel-mit-led-65w-1-2m-beige
+
+USB_Charging_Cable_A_C:
+  Name: USB Cable USB-A / USB-C to USB-C (black)
+  Description: USB cable for programming boards from USB-A or USB-C ports
+  Specs:
+    German: Ladekabel USB-A / USB-C auf USB-C, schwarz
+  Suppliers:
+    Reichelt:
+      PartNo: "321659"
+      Link: https://secure.reichelt.com/de/en/charging_cable_usb-a_usb-c_-_usb-c_black-p321659.html
+
+Test_Lead_Red:
+  Name: Test Lead 1.0 mm², 1.0 m, Red (shrouded)
+  Description: Safety test lead for bench power supply / multimeter
+  Specs:
+    German: Messleitung 1,0 mm², 1,0 m, rot, gesichert
+  Suppliers:
+    Reichelt:
+      PartNo: "106168"
+      Link: https://www.reichelt.de/de/de/shop/produkt/messleitung_1_0_mm_1_0_m_rot_gesichert-106168
+
+Test_Lead_Black:
+  Name: Test Lead 1.0 mm², 1.0 m, Black (shrouded)
+  Description: Safety test lead for bench power supply / multimeter
+  Specs:
+    German: Messleitung 1,0 mm², 1,0 m, schwarz, gesichert
+  Suppliers:
+    Reichelt:
+      PartNo: "106167"
+      Link: https://www.reichelt.de/de/de/shop/produkt/messleitung_1_0_mm_1_0_m_schwarz_gesichert-106167
+
+Alligator_Clips_Joyit:
+  Name: Joy-it Alligator Clip Cables (COM-KROKO-50)
+  Description: Quick test connections
+  Specs:
+    German: Krokodilklemmen-Kabel (Joy-it COM-KROKO-50)
+  Suppliers:
+    Conrad:
+      PartNo: "1834176"
+      Link: https://www.conrad.de/de/p/joy-it-com-kroko-50-schnellverbindungs-krokodilklemmen-passend-fuer-einplatinen-computer-arduino-banana-pi-raspberry-1834176.html
+
+Mounting_Flange_4mm_Makeblock:
+  Name: Makeblock Mounting Flange for Ø 4 mm Shaft (2 pcs)
+  Description: Aluminium flange to attach parts to a 4 mm motor shaft
+  Specs:
+    German: Makeblock Montageflansch Ø 4 mm Welle (2 St.)
+  Suppliers:
+    BerryBase:
+      PartNo: "makeblock-montageflansch-oe4mm-welle-aluminium-eloxiert-inkl-befestigungsschrauben-2er-pack"
+      Link: https://www.berrybase.de/makeblock-montageflansch-oe4mm-welle-aluminium-eloxiert-inkl-befestigungsschrauben-2er-pack
+
+Multimeter_UNI_T_UT131B:
+  Name: UNI-T UT131B Digital Multimeter
+  Description: Compact digital multimeter
+  Specs:
+    German: Digitalmultimeter UNI-T UT131B
+  Suppliers:
+    Conrad:
+      PartNo: "927189739"
+      Link: https://www.conrad.de/de/p/uni-t-uni-trend-ut131b-lcd-66-x-51-mm-akku-1-5-v-131-mm-58-mmdigital-927189739.html
+
+Caliper_Plastic_150mm:
+  Name: Caliper 150 mm (analog / digital, plastic)
+  Description: Caliper for measuring components before 3D modelling
+  Specs:
+    German: Messschieber analog/digital, 150 mm, Kunststoff
+  Suppliers:
+    Reichelt:
+      PartNo: "295647"
+      Link: https://www.reichelt.de/de/de/shop/produkt/messschieber_analog_digital_150_mm_kunststoff-295647

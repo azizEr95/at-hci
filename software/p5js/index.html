@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haptic Controller — p5.js WebSerial Host</title>
+  <script src="lib/p5.min.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #14161a; color: #f0f2f5; margin: 24px; }
+    button { padding: 8px 14px; margin-right: 8px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h2>Haptic Controller — p5.js + WebSerial</h2>
+  <p>Works in Chrome / Edge over <code>localhost</code> or HTTPS with Arduino UNO R4 or ESP32.</p>
+  <div style="margin-bottom: 16px;">
+    <button id="connectBtn">Connect Serial</button>
+    <button id="clickBtn">Short Click (P,180,40)</button>
+    <button id="pulseBtn">Strong Pulse (P,255,150)</button>
+    <button id="stopBtn">Stop (X)</button>
+  </div>
+  <script src="sketch.js"></script>
+</body>
+</html>

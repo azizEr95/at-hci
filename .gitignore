@@ -1,0 +1,44 @@
+# GitBuilding build output
+_site/
+_build/
+*.gbcache
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# KiCad backups & temporary files
+electronics/*-backups/
+electronics/*.lck
+electronics/*.kicad_pcb-bak
+electronics/*.kicad_sch-bak
+electronics/fp-info-cache
+
+# SolidCraft temporary / recovery files
+
+# Local agent instructions & private course notes (never commit)
+.agents/
+TODO.md
+cad/*.tmp
+cad/*.bak
+
+# Third-party CAD downloads (e.g., GrabCAD) — keep local only, link to the source instead
+cad/**/grabcad/
+
+# Arduino / PlatformIO build artifacts
+firmware/**/.pio/
+firmware/**/build/
+
+# HCI evaluation raw personal data (NEVER commit participant personal data)
+evaluation/raw_personal_data/
+*.mp4
+*.mov
+*.wav

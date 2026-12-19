@@ -1,0 +1,64 @@
+Title: Project Name
+Authors:
+  - Student Team Name
+Affiliation: Advanced Topics in Human Computer Interaction, Berliner Hochschule für Technik (BHT)
+License: CC-BY-SA-4.0
+LandingPage: index.md
+
+# Files outside docs/ that pages may link to (link path e.g. ../cad/exports/housing_top.stl):
+# the linked files are copied into the site.
+ExternalDirs:
+  cad: ../cad
+  firmware: ../firmware
+  software: ../software
+  electronics: ../electronics
+
+CustomCategories:
+  Electronics:
+    Reuse: false
+    DisplayName: Electronics & Modules
+  PrintedPart:
+    Reuse: false
+    DisplayName: 3D Printed Parts
+  Fastener:
+    Reuse: false
+    DisplayName: Fasteners & Mechanical Parts
+  Material:
+    Reuse: false
+    DisplayName: Prototyping Materials
+
+Navigation:
+  - Title: "Project Overview"
+    Link: index.html
+  - Title: "Project Requirements"
+    Link: project-requirements.md
+  - Title: "Vibrotactile Design Guidelines"
+    Link: haptic-design-guidelines.md
+  - Title: "Haptic Controller Categorization"
+    Link: haptic-categorization.md
+  - Title: "Technical Stack"
+    Link: technical-stack.md
+  - Title: "Lab Components"
+    Link: lab-components.md
+  - Title: "Repository & Workflow"
+    Link: repository-workflow.md
+  - Title: "Optional Tools & AI"
+    Link: optional-ai-tools.md
+  - Title: "Concept & Haptic Interaction"
+    Link: concept-haptic-interaction.md
+  - Title: "Electronics & Haptic Cues"
+    Link: electronics-software.md
+  - Title: "3D Modelling & Printing"
+    Link: 3d-modelling-assembly.md
+  - Title: "Bill of Materials"
+    Link: index_BOM.html
+  - Title: "Demo & Results"
+    Link: demo-results.md
+
+ExtraPagesForPDF:
+  - project-requirements.md
+  - haptic-design-guidelines.md
+  - haptic-categorization.md
+  - technical-stack.md
+  - repository-workflow.md
+  - optional-ai-tools.md

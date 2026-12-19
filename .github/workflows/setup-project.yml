@@ -1,0 +1,155 @@
+# Set up milestones, labels & issues
+#
+# "Use this template" copies files only — not milestones, labels, or issues.
+# Run this workflow ONCE in your new team repository:
+#   Actions tab -> "Set up milestones & issues" -> Run workflow
+#
+# It copies the course milestones (M1–M6), labels, and starter issues from the
+# course repository. Anything that already exists (same name / title) is skipped,
+# so running it twice does not create duplicates.
+#
+# It also removes AI_ASSISTANCE.md, the lecturer's AI declaration for the course
+# template; declare your own AI use in AI_USAGE.md.
+
+name: Set up milestones & issues
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_repo:
+        description: "Course repository to copy from (owner/name)"
+        required: true
+        default: "JuanOlaya/advanced-topics-in-hci"
+
+permissions:
+  contents: write # only to remove AI_ASSISTANCE.md
+  issues: write
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    # Never run in the course repository itself
+    if: github.repository != inputs.source_repo
+    steps:
+      - name: Copy milestones, labels & issues from the course repository
+        uses: actions/github-script@v7
+        env:
+          SOURCE_REPO: ${{ inputs.source_repo }}
+        with:
+          script: |
+            const [srcOwner, srcRepo] = process.env.SOURCE_REPO.split("/");
+            const src = { owner: srcOwner, repo: srcRepo };
+            const dst = { owner: context.repo.owner, repo: context.repo.repo };
+            const pause = (ms) => new Promise((r) => setTimeout(r, ms));
+
+            // --- Labels: create missing ones, align color/description of existing ones ---
+            const srcLabels = await github.paginate(github.rest.issues.listLabelsForRepo, { ...src, per_page: 100 });
+            const dstLabels = await github.paginate(github.rest.issues.listLabelsForRepo, { ...dst, per_page: 100 });
+            const dstLabelNames = new Set(dstLabels.map((l) => l.name));
+            for (const l of srcLabels) {
+              const data = { ...dst, name: l.name, color: l.color, description: l.description || "" };
+              if (dstLabelNames.has(l.name)) {
+                await github.rest.issues.updateLabel(data);
+                core.info(`Label updated: ${l.name}`);
+              } else {
+                await github.rest.issues.createLabel(data);
+                core.info(`Label created: ${l.name}`);
+              }
+            }
+
+            // --- Milestones: create missing ones (matched by title) ---
+            const srcMilestones = await github.paginate(github.rest.issues.listMilestones, { ...src, state: "all", per_page: 100 });
+            const dstMilestones = await github.paginate(github.rest.issues.listMilestones, { ...dst, state: "all", per_page: 100 });
+            const milestoneByTitle = new Map(dstMilestones.map((m) => [m.title, m.number]));
+            for (const m of srcMilestones.sort((a, b) => a.number - b.number)) {
+              if (milestoneByTitle.has(m.title)) {
+                core.info(`Milestone exists: ${m.title}`);
+                continue;
+              }
+              const created = await github.rest.issues.createMilestone({
+                ...dst,
+                title: m.title,
+                description: m.description || "",
+                ...(m.due_on ? { due_on: m.due_on } : {}),
+              });
+              milestoneByTitle.set(m.title, created.data.number);
+              core.info(`Milestone created: ${m.title}`);
+            }
+
+            // --- Issues: create missing ones (matched by title), milestone by milestone ---
+            // (M1 first, then M2, ...; within a milestone in the course order; issues
+            // without a milestone last), so each team's numbers run in sequence.
+            const milestoneOrder = new Map(
+              srcMilestones.sort((a, b) => a.number - b.number).map((m, idx) => [m.title, idx])
+            );
+            const rank = (i) => (i.milestone && milestoneOrder.has(i.milestone.title)
+              ? milestoneOrder.get(i.milestone.title)
+              : milestoneOrder.size);
+            const srcIssues = (await github.paginate(github.rest.issues.listForRepo, { ...src, state: "open", per_page: 100 }))
+              .filter((i) => !i.pull_request)
+              .sort((a, b) => rank(a) - rank(b) || a.number - b.number);
+            const dstIssues = (await github.paginate(github.rest.issues.listForRepo, { ...dst, state: "all", per_page: 100 }))
+              .filter((i) => !i.pull_request);
+            const dstByTitle = new Map(dstIssues.map((i) => [i.title, i.number]));
+
+            const numberMap = new Map(); // course issue number -> team issue number
+            const createdNow = [];
+            for (const i of srcIssues) {
+              if (dstByTitle.has(i.title)) {
+                numberMap.set(i.number, dstByTitle.get(i.title));
+                core.info(`Issue exists: ${i.title}`);
+                continue;
+              }
+              const created = await github.rest.issues.create({
+                ...dst,
+                title: i.title,
+                body: i.body || "",
+                labels: i.labels.map((l) => (typeof l === "string" ? l : l.name)),
+                ...(i.milestone && milestoneByTitle.has(i.milestone.title)
+                  ? { milestone: milestoneByTitle.get(i.milestone.title) }
+                  : {}),
+              });
+              numberMap.set(i.number, created.data.number);
+              createdNow.push({ number: created.data.number, body: i.body || "" });
+              core.info(`Issue created: #${created.data.number} ${i.title}`);
+              await pause(400); // stay below GitHub's content-creation rate limit
+            }
+
+            // --- Fix cross-references (#12) if the team numbering differs from the course ---
+            const ref = /(^|[^\w&/#])#(\d+)\b/g;
+            for (const c of createdNow) {
+              const fixed = c.body.replace(ref, (all, pre, n) =>
+                numberMap.has(Number(n)) ? `${pre}#${numberMap.get(Number(n))}` : all
+              );
+              if (fixed !== c.body) {
+                await github.rest.issues.update({ ...dst, issue_number: c.number, body: fixed });
+                core.info(`References updated in #${c.number}`);
+              }
+            }
+
+            // --- Remove the lecturer's AI declaration (AI_ASSISTANCE.md) from the team repository ---
+            let removedDeclaration = false;
+            if (`${dst.owner}/${dst.repo}`.toLowerCase() !== "juanolaya/advanced-topics-in-hci") {
+              try {
+                const file = await github.rest.repos.getContent({ ...dst, path: "AI_ASSISTANCE.md" });
+                await github.rest.repos.deleteFile({
+                  ...dst,
+                  path: "AI_ASSISTANCE.md",
+                  sha: file.data.sha,
+                  message: "Remove the course's AI_ASSISTANCE.md (declare your own AI use in AI_USAGE.md)",
+                });
+                removedDeclaration = true;
+                core.info("Removed AI_ASSISTANCE.md");
+              } catch (e) {
+                if (e.status !== 404) throw e;
+                core.info("AI_ASSISTANCE.md not found (already removed)");
+              }
+            }
+
+            await core.summary
+              .addHeading("Milestones, labels & issues are ready")
+              .addRaw(`Copied from ${process.env.SOURCE_REPO}: ${srcLabels.length} labels, ` +
+                      `${srcMilestones.length} milestones, ${createdNow.length} new issues ` +
+                      `(${srcIssues.length - createdNow.length} already existed).` +
+                      (removedDeclaration ? " Removed the course's AI_ASSISTANCE.md." : ""))
+              .write();

@@ -1,0 +1,420 @@
+/* Section headers with native typography and clear visual hierarchy in the sidebar */
+.nav-list:not(.js-nav-groups) li:has(> a[href$="index.html"])::before,
+.nav-list:not(.js-nav-groups) li:has(> a[href$="concept-haptic-interaction.html"])::before {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    padding: 9px 12px 9px 13px;
+    border-top: 1px solid #cbd5e1;
+    border-bottom: 1px solid #e2e8f0;
+    background: #f1f5f9;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: normal;
+    white-space: nowrap;
+    color: #0f172a;
+}
+
+.nav-list:not(.js-nav-groups) li:has(> a[href$="index.html"])::before {
+    content: "Course Guide";
+    border-left: 3px solid #64748b;
+}
+
+.nav-list:not(.js-nav-groups) li:has(> a[href$="concept-haptic-interaction.html"])::before {
+    content: "Project Deliverables";
+    border-left: 3px solid #2870B8;
+}
+
+/* Collapsible section headers (buttons added by scripts/render_bom_table.py) */
+.nav-list li.nav-group {
+    margin-top: 10px;
+    margin-bottom: 4px;
+}
+
+.nav-list li.nav-group button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 9px 12px 9px 13px;
+    border: none;
+    border-top: 1px solid #cbd5e1;
+    border-bottom: 1px solid #e2e8f0;
+    background: #f1f5f9;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: left;
+    white-space: nowrap;
+    color: #0f172a;
+    cursor: pointer;
+}
+
+.nav-list li.nav-group-course-guide button {
+    border-left: 3px solid #64748b;
+}
+
+.nav-list li.nav-group-project-deliverables button {
+    border-left: 3px solid #2870B8;
+}
+
+.nav-list li.nav-group button::before {
+    content: "\25B6";
+    font-size: 0.7rem;
+    color: #64748b;
+    transition: transform 0.15s ease;
+}
+
+.nav-list li.nav-group button[aria-expanded="true"]::before {
+    transform: rotate(90deg);
+}
+
+.nav-list li.nav-group button:hover {
+    background: #e2e8f0;
+}
+
+.nav-list li.nav-group button:focus-visible {
+    outline: 2px solid #2870B8;
+    outline-offset: -2px;
+}
+
+.nav-list li[hidden] {
+    display: none;
+}
+
+/* Slightly smaller, lighter, and indented child pages for clear typographic hierarchy */
+.nav-list a[href$="index.html"],
+.nav-list a[href$="concept-haptic-interaction.html"],
+.nav-list a[href$="electronics-software.html"],
+.nav-list a[href$="3d-modelling-assembly.html"],
+.nav-list a[href$="index_BOM.html"],
+.nav-list a[href$="demo-results.html"],
+.nav-list a[href$="project-requirements.html"],
+.nav-list a[href$="haptic-categorization.html"],
+.nav-list a[href$="haptic-design-guidelines.html"],
+.nav-list a[href$="technical-stack.html"],
+.nav-list a[href$="lab-components.html"],
+.nav-list a[href$="repository-workflow.html"],
+.nav-list a[href$="optional-ai-tools.html"] {
+    padding: 8px 12px 8px 22px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: #334155;
+}
+
+.nav-list a.active,
+.nav-list a:hover {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+/* Clean table styling for the unified Bill of Materials page */
+.bom-table-wrap {
+    overflow-x: auto;
+    margin: 16px 0 24px 0;
+}
+
+table.bom-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+table.bom-table th,
+table.bom-table td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+    vertical-align: middle;
+}
+
+table.bom-table thead th {
+    background: #f1f5f9;
+    border-bottom: 2px solid #cbd5e1;
+    font-weight: 700;
+    color: #0f172a;
+    white-space: nowrap;
+}
+
+table.bom-table tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+table.bom-table .bom-qty {
+    text-align: center;
+    white-space: nowrap;
+    font-weight: 600;
+}
+
+/* Centered Markdown content images with click-to-zoom lightbox */
+p > img:only-child {
+    display: block;
+    margin: 14px auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+    transition: box-shadow 0.15s ease;
+}
+
+p > img:only-child:hover {
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.16);
+}
+
+.gb-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(15, 23, 42, 0.88);
+    backdrop-filter: blur(4px);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    cursor: zoom-out;
+}
+
+.gb-lightbox.open {
+    display: flex;
+}
+
+.gb-lightbox-img {
+    max-width: 94vw;
+    max-height: 86vh;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+    background: #ffffff;
+    cursor: default;
+}
+
+.gb-lightbox-caption {
+    margin-top: 12px;
+    color: #e2e8f0;
+    font-size: 0.88rem;
+    text-align: center;
+    max-width: 85vw;
+    line-height: 1.4;
+}
+
+.gb-lightbox-close {
+    position: fixed;
+    top: 16px;
+    right: 20px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    background: rgba(15, 23, 42, 0.78);
+    color: #ffffff;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gb-lightbox-close:hover {
+    background: rgba(30, 41, 59, 0.95);
+}
+
+/* Collapsible Milestones & Issues table (repository-workflow.md) */
+.ms-table .ms-head td {
+    padding: 0;
+    background: #f8fafc;
+}
+
+.ms-table .ms-headwrap {
+    display: flex;
+    align-items: center;
+}
+
+.ms-table .ms-head label {
+    flex: 1;
+}
+
+.ms-table .ms-gh {
+    padding: 0 10px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.ms-table .ms-head label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 10px;
+    cursor: pointer;
+    color: #0f172a;
+}
+
+.ms-table .ms-head label::before {
+    content: "\25B6";
+    font-size: 0.7rem;
+    color: #64748b;
+    transition: transform 0.15s ease;
+}
+
+.ms-table .ms-group:has(input:checked) .ms-head label::before {
+    transform: rotate(90deg);
+}
+
+.ms-table .ms-head input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.ms-table .ms-head:has(input:focus-visible) label {
+    outline: 2px solid #2870B8;
+    outline-offset: -2px;
+}
+
+.ms-table .ms-head:hover td {
+    background: #f1f5f9;
+}
+
+.ms-table .ms-count {
+    margin-left: auto;
+    font-size: 0.82rem;
+    color: #64748b;
+}
+
+.ms-table .ms-row {
+    display: none;
+}
+
+.ms-table .ms-group:has(input:checked) .ms-row {
+    display: table-row;
+}
+
+/* Pastel yellow notice box (optional-ai-tools.md — BHT AI Guideline) */
+.ai-notice {
+    margin: 16px 0 28px 0;
+    padding: 14px 18px;
+    background: #fffbeb;
+    border: 1px solid #fcd34d;
+    border-left: 4px solid #f59e0b;
+    border-radius: 6px;
+    color: #422006;
+    font-size: 0.95rem;
+}
+
+.ai-notice p {
+    margin: 0 0 10px 0;
+}
+
+.ai-notice .ai-notice-title {
+    font-weight: 700;
+    color: #78350f;
+}
+
+.ai-notice ol {
+    margin: 0;
+    padding-left: 22px;
+}
+
+.ai-notice li {
+    margin: 4px 0;
+}
+
+.ai-notice a {
+    color: #92400e;
+}
+
+/* Phones: the menu icon toggles the menu (script in scripts/render_bom_table.py)
+   instead of GitBuilding's hover, which a touch screen cannot close */
+@media screen and (max-width: 600px) {
+    .sidebar.js-menu:hover .nav-list {
+        display: none;
+    }
+
+    .sidebar.js-menu {
+        position: relative;
+        overflow: visible; /* GitBuilding's overflow: auto would clip the open menu */
+    }
+
+    /* The open menu lies over the page instead of pushing it sideways */
+    .sidebar.js-menu.menu-open .nav-list {
+        display: block;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        z-index: 50;
+        width: min(300px, calc(100vw - 30px));
+        max-height: 75vh;
+        overflow-y: auto;
+        padding-bottom: 5px;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 6px;
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.18);
+    }
+
+    .sidebar.js-menu .menu-icon {
+        width: 40px;
+        height: 32px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: -6px 0 0 -10px;
+    }
+}
+
+/* Wider sidebar so every page link stays on one line, also when bold (active/hover) */
+@media screen and (min-width: 601px) {
+    nav {
+        min-width: 280px;
+    }
+
+    .sidebar {
+        width: 280px;
+    }
+}
+
+/* Standard page width for all documentation pages (GitBuilding default is 740px).
+   Applies to the header and the content column so they stay aligned. */
+.wrapper {
+    max-width: 1120px;
+}
+
+/* Project name and team still to replace (buildconf.yaml Title / Authors);
+   added on the Project Deliverables pages by scripts/render_bom_table.py */
+.todo-field {
+    background: #fef9c3;
+    color: #6b5a1e;
+    font-style: italic;
+    padding: 0 4px;
+    border-radius: 3px;
+}
+
+/* BOM table while it still lists the starter example (scripts/render_bom_table.py) */
+table.bom-table.bom-template tbody td {
+    background: #fef9c3;
+    color: #6b5a1e;
+    font-style: italic;
+}
+
+/* Kind of haptic output in the Haptic Interaction Mapping table (vibration, shape, motion) */
+.output-tag {
+    display: inline-block;
+    padding: 0 7px;
+    margin: 1px 2px;
+    font-size: 0.78em;
+    font-weight: 600;
+    line-height: 1.5;
+    white-space: nowrap;
+    vertical-align: middle;
+    color: #1e3a5f;
+    background: #e0ecf8;
+    border: 1px solid #b6cde6;
+    border-radius: 10px;
+}

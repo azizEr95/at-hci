@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haptic Cues Player (p5.js + WebSerial)</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="../lib/p5.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="topbar-row">
+        <div class="title-group">
+          <h1>Haptic Cues Player</h1>
+          <span class="subtitle">p5.js + WebSerial &middot; <code>Haptic_Cues_Manager.ino</code> (115200 baud)</span>
+        </div>
+        <button id="sound-btn" class="btn btn-icon btn-sound active" type="button" title="Sound feedback: ON" aria-label="Sound feedback" aria-pressed="true">
+          <svg id="sound-icon-on" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg id="sound-icon-off" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            <line x1="2" y1="2" x2="22" y2="22"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="controls">
+        <div class="controls-left">
+          <button id="connect-btn" class="btn btn-primary" type="button">Connect Arduino</button>
+          <button id="action-btn" class="btn btn-loop" type="button" title="Loop: repeat the next cue until Stop">&#8635; Loop</button>
+          <div class="seg" role="group" aria-label="Haptic intensity (Xbox Accessibility Guideline 110)" title="Player-adjustable intensity (Xbox Accessibility Guideline 110)">
+            <span class="seg-label">Intensity</span>
+            <button type="button" class="seg-btn" data-pct="50" aria-pressed="false">50%</button>
+            <button type="button" class="seg-btn" data-pct="75" aria-pressed="false">75%</button>
+            <button type="button" class="seg-btn" data-pct="100" aria-pressed="true">100%</button>
+          </div>
+        </div>
+        <span id="status-badge" class="status-pill status-preview" hidden><span class="status-dot"></span><span id="status-text">Visual Preview Mode</span></span>
+      </div>
+    </header>
+
+    <div id="browser-note" class="notice" hidden>
+      WebSerial requires Chrome, Edge, or Opera over HTTPS. You can still preview all 65 PWM waveforms below.
+    </div>
+
+    <div class="canvas-panel">
+      <div id="p5-container"></div>
+      <div class="telemetry">
+        <span>Active cue: <strong id="active-cue-label">None</strong></span>
+        <span>PWM: <strong id="pwm-label">  0 / 255 (  0%)</strong></span>
+        <span>LED (D13): <span id="led-dot" class="led-dot"></span></span>
+      </div>
+    </div>
+
+    <div id="cue-groups" class="cue-groups"></div>
+
+    <footer class="app-caption">
+      <p>Haptic cues aligned with <a href="https://juanolaya.github.io/advanced-topics-in-hci/haptic-design-guidelines.html" target="_blank" rel="noopener">Apple, Google, Meta, Microsoft &amp; Razer guidelines</a>.</p>
+      <p>Feel them with the <a href="https://juanolaya.github.io/advanced-topics-in-hci/electronics-software.html#wiring-circuit-documentation" target="_blank" rel="noopener">Starter Schematic (Arduino + Vibromotor)</a> connected by USB,<br>or open this page in Chrome on Android.</p>
+    </footer>
+  </div>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
